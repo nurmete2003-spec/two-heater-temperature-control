@@ -7,7 +7,7 @@ with a DC precompensator, validated in a Simscape Foundation Thermal model.
 
 **Author:** Ayşe Nur Mete · **Course:** EEE 4525 Control System Design · **Lecturer:** Res. Assist. Ali Can Erüst
 
-**Report:** [PDF](report/Two-Heater_Control_System_Report.pdf) · [Word](report/Two-Heater_Control_System_Report.docx)
+
 
 ## Key results
 | | PP+I | LQR |
