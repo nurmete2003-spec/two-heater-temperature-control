@@ -36,7 +36,6 @@ feedback gains, passes about three times more noise into the heater power.
 | `heater_case_compare.m` | PP+I vs LQR for plant-mismatch cases |
 | `heater_report_figures.m`, `heater_report_tables.m` | Figures and tables used in the report |
 | `run_report.m` | One command that produces all report figures and tables from the saved Simscape results (Simulink not needed) |
-| `report/` | The project report (PDF and Word) |
 | `figures/` | Report figures F1–F3 produced by `run_report.m` |
 
 ## Saved Simscape results
